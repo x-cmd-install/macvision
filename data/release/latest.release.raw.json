@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 388,
       "digest": "sha256:bb61b763370687bce3f1a3c54f007791552b2b9b66340d4c837e494649e1db53",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/BUILD_INFO.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10231,
       "digest": "sha256:10b84a9005a2fec823770b8e48ea6ef219270004ce9b21bebebc85aa39744493",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/BUILD_INFO.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 118032,
       "digest": "sha256:b3b33746e06871d58ce4e76d698029490c0ee6bcccfee58f6f33f00679e55d65",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/macvision-darwin-arm64.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10327,
       "digest": "sha256:6d819365f45fb69d08c9e6fb29a48c5fbf64912b3ee2a6651ba04a5bf8142fb9",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/macvision-darwin-arm64.tar.xz.sigstore.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 241796,
       "digest": "sha256:49a5cbf2a3b1489e00eefcb7c2bf071cf89fb77a9f6606efb658a0065883496f",
-      "download_count": 110,
+      "download_count": 112,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/macvision-darwin-universal.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10119,
       "digest": "sha256:d05a39a4b10f58420714737cf948a7a63946fd1bb7126e61c152dc0888c97ae9",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/macvision-darwin-universal.tar.xz.sigstore.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 142520,
       "digest": "sha256:ea38a3e15a01312451c85fa5da5752b940ab69fee2f5c565d0ad4febe4832fbc",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/macvision-darwin-x64.tar.xz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10327,
       "digest": "sha256:65aa124b502b6483b28195e08bd2d8d55d99bd5a0a8bb98af41fc0379f79d823",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/macvision-darwin-x64.tar.xz.sigstore.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 23171,
       "digest": "sha256:1f0d164331218dd9f5a348d116b0eca3d303a87723463175a755baf4b5373b20",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-07-03T13:19:01Z",
       "updated_at": "2026-07-03T13:19:02Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/multiple.intoto.jsonl"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 371,
       "digest": "sha256:1becd64803b1987876b26ac2465cc4478d28392c331a2137ca02628f27a7ae05",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/SHA256SUMS"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 10327,
       "digest": "sha256:a5124622105b3e0a69d3b4547e0973202030ad78f58675ee062b82e142709495",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-07-03T13:18:03Z",
       "updated_at": "2026-07-03T13:18:03Z",
       "browser_download_url": "https://github.com/ljh-sh/macvision/releases/download/v0.2.0/SHA256SUMS.sigstore.json"
